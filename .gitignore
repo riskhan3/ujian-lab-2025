@@ -1,0 +1,22 @@
+# === PHP ===
+*.log
+*.cache
+
+# === Konfigurasi lokal (sensitif) ===
+# Jika ingin mengecualikan koneksi.php dari repo, uncomment baris di bawah:
+# koneksi.php
+
+# === IDE & Editor ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === XAMPP / Server ===
+error_log
+access_log
